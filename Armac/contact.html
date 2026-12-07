@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact - Cat Paradise</title>
+    <link rel="icon" type="image/x-icon" href="Elements/favicon.ico">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav" aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="cats.html">Cats</a></li>
+                <li><a href="infoaboutcats.html">Info</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="site-tools">
+            <button class="accessibility-toggle" type="button" aria-expanded="false" aria-controls="accessibility-panel">Accessibility</button>
+            <button class="music-toggle" type="button" aria-expanded="false" aria-controls="music-panel">Music</button>
+            <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+            <div class="settings-panel" id="accessibility-panel" hidden>
+                <h2>Accessibility settings</h2>
+                <label for="text-size">Text size</label>
+                <select id="text-size">
+                    <option value="normal">Normal</option>
+                    <option value="large">Large</option>
+                    <option value="larger">Largest</option>
+                </select>
+                <div class="settings-options">
+                    <label><input id="high-contrast" type="checkbox"> High contrast</label>
+                    <label><input id="dyslexia-font" type="checkbox"> Dyslexia-friendly font</label>
+                    <label><input id="underline-links" type="checkbox"> Underline links</label>
+                    <label><input id="increased-spacing" type="checkbox"> Increase spacing</label>
+                    <label><input id="reduced-motion" type="checkbox"> Reduce motion</label>
+                    <label><input id="reading-guide-toggle" type="checkbox"> Reading guide</label>
+                </div>
+                <button id="reset-settings" class="reset-settings" type="button">Reset accessibility settings</button>
+                <p id="settings-status" role="status" aria-live="polite"></p>
+            </div>
+            <div class="settings-panel music-panel" id="music-panel" hidden>
+                <h2>Custom music</h2>
+                <label for="music-file">Upload your music</label>
+                <input id="music-file" type="file" accept="audio/*">
+                <label for="music-volume">Volume <output id="music-volume-value" for="music-volume">75%</output></label>
+                <input id="music-volume" type="range" min="0" max="1" step="0.01" value="0.75">
+                <audio id="custom-music" controls hidden></audio>
+                <button id="remove-music" class="music-remove" type="button" hidden>Remove music</button>
+                <p id="music-status" role="status" aria-live="polite"></p>
+            </div>
+        </div>
+    </header>
+
+    <section id="text">
+        <h2>If you want to get in touch you can get in touch with us by calling us</h2>
+        <p>Our number is 44+1234567890</p>
+        <p>Our email is contact@catwebsite.com</p>
+        <p>I hope you enjoy the website!</p>
+    </section>
+
+    <section id="images" aria-label="Cat gallery">
+        <img src="Elements/Banner.jpg" alt="A cat being held">
+        <img src="Elements/Image 1.jpg" alt="A kitten">
+        <img src="Elements/Image 2.jpg" alt="A cat">
+        <img src="Elements/Image 3.jpg" alt="A cartoon cat">
+        <img src="Elements/Image 4.jpg" alt="A cat">
+        <img src="Elements/Image 5.jpg" alt="A cat being held">
+    </section>
+    <div class="reading-guide" aria-hidden="true"></div>
+    <script src="site-tools.js"></script>
+</body>
+</html>
